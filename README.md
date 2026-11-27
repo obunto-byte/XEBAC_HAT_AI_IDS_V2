@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/xebac-hat-banner.svg" alt="XEBAC HAT AI-IDS banner" width="100%">
+</p>
+
 # XEBAC HAT AI-IDS
 
 **Defensive Intrusion Detection & Security Monitoring** — Windows-first, FastAPI, SQLite and explainable behavioural detection.
@@ -47,7 +51,7 @@ Requirements: Python 3.10+. No Docker or Node.js is required for the basic dashb
 ### Manual setup (PowerShell)
 ```powershell
 py -3 -m venv .venv
-.\.venv\Scripts\Activate.ps1
+.\\.venv\\Scripts\\Activate.ps1
 python -m pip install --upgrade pip
 pip install -r requirements.txt
 python -m uvicorn app.main:app --host 127.0.0.1 --port 8000
